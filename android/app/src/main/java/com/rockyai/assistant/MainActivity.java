@@ -63,7 +63,7 @@ public class MainActivity extends BridgeActivity {
     }
 
     @Override
-    protected void onResume() {
+    public void onResume() {
         super.onResume();
         if (Settings.canDrawOverlays(this) && bubble == null) {
             // आइकन यूज़र के Show दबाने पर ही दिखेगा।
@@ -150,7 +150,7 @@ public class MainActivity extends BridgeActivity {
     }
 
     @Override
-    protected void onDestroy() {
+    public void onDestroy() {
         hideBubble();
         super.onDestroy();
     }
